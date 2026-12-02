@@ -1,6 +1,6 @@
 /* Rift Select web analytics. Set websiteId to the public Website ID from your own Umami Cloud account. No API keys or passwords belong here. */
 (() => {
-  const websiteId = "";
+  const websiteId = "75e76ffb-2608-4c83-bfcd-8ef714ecd32a";
   if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(websiteId)) return;
   if (location.hostname !== "kerlern4109-svg.github.io" || !location.pathname.startsWith("/rift-select/")) return;
   const tracker = document.createElement("script");
